@@ -1,0 +1,4 @@
+biopython
+sentence-transformers
+chromadb
+ragas

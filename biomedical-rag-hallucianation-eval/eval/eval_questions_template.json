@@ -1,0 +1,19 @@
+{
+  "_instructions": "After running fetch_pubmed.py, open data/pubmed_abstracts.json and pick 20-30 abstracts. For each, write ONE question whose answer is explicitly stated in that abstract's text (not something you infer). This becomes your ground truth: a good RAG system should retrieve that exact pmid and answer using its content. Mix question types: (1) direct fact lookup, (2) drug-name/synonym queries e.g. using 'lecanemab' vs a brand name, (3) MeSH-term-style queries using medical jargon a patient wouldn't use.",
+  "questions": [
+    {
+      "id": "q1",
+      "question": "REPLACE: e.g. What was the reported rate of ARIA-E (amyloid-related imaging abnormalities) in the lecanemab Phase 3 trial?",
+      "expected_pmid": "REPLACE_WITH_PMID",
+      "expected_answer_snippet": "REPLACE: the specific fact/number from the abstract that answers this",
+      "question_type": "direct_fact"
+    },
+    {
+      "id": "q2",
+      "question": "REPLACE",
+      "expected_pmid": "REPLACE",
+      "expected_answer_snippet": "REPLACE",
+      "question_type": "synonym_stress_test"
+    }
+  ]
+}
