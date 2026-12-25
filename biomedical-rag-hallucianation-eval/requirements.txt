@@ -2,3 +2,5 @@ biopython
 sentence-transformers
 chromadb
 ragas
+langchain
+langchain-text-splitters
