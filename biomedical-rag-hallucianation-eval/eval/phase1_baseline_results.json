@@ -1,0 +1,283 @@
+{
+  "accuracy": 91.30434782608695,
+  "correct": 21,
+  "total": 23,
+  "details": [
+    {
+      "id": "q1",
+      "question": "What was the health care sector ICER (incremental cost-effectiveness ratio) for aducanumab relative to standard care for early Alzheimer's disease?",
+      "expected_pmid": "35344024",
+      "retrieved_pmids": [
+        "35022306",
+        "35344024",
+        "35344024"
+      ],
+      "hit": true,
+      "question_type": "direct_fact"
+    },
+    {
+      "id": "q2",
+      "question": "What annual price was assumed for donanemab in this cost-effectiveness analysis?",
+      "expected_pmid": "35344024",
+      "retrieved_pmids": [
+        "35344024",
+        "35344024",
+        "41837605"
+      ],
+      "hit": true,
+      "question_type": "direct_fact"
+    },
+    {
+      "id": "q3",
+      "question": "At what cost-effectiveness threshold (dollars per QALY) did this study evaluate whether aducanumab and donanemab were cost-effective?",
+      "expected_pmid": "35344024",
+      "retrieved_pmids": [
+        "35344024",
+        "35344024",
+        "35022306"
+      ],
+      "hit": true,
+      "question_type": "direct_fact"
+    },
+    {
+      "id": "q4",
+      "question": "What SUVR (standardized uptake value ratio) range did 18-month-old transgenic mice show in brain at 72 hours after injection of the di-scFv [124I]3D6-8D3 radioligand?",
+      "expected_pmid": "30300753",
+      "retrieved_pmids": [
+        "30300753",
+        "33376140",
+        "23555563"
+      ],
+      "hit": true,
+      "question_type": "direct_fact"
+    },
+    {
+      "id": "q5",
+      "question": "What receptor did researchers use as a 'brain-blood shuttle' to help the antibody-based radioligand cross the blood-brain barrier?",
+      "expected_pmid": "30300753",
+      "retrieved_pmids": [
+        "26892305",
+        "12535702",
+        "30300753"
+      ],
+      "hit": true,
+      "question_type": "direct_fact"
+    },
+    {
+      "id": "q6",
+      "question": "At what age (in days) were the immunized APP/PS1 mice sacrificed in this P-glycoprotein knockout study?",
+      "expected_pmid": "27915995",
+      "retrieved_pmids": [
+        "27915995",
+        "17582399",
+        "41566565"
+      ],
+      "hit": true,
+      "question_type": "direct_fact"
+    },
+    {
+      "id": "q7",
+      "question": "What happened to cerebral amyloid angiopathy severity in P-glycoprotein knockout mice after active immunization against amyloid-beta, compared to normal mice?",
+      "expected_pmid": "27915995",
+      "retrieved_pmids": [
+        "27915995",
+        "27915995",
+        "27915995"
+      ],
+      "hit": true,
+      "question_type": "direct_fact"
+    },
+    {
+      "id": "q8",
+      "question": "Did the phase 3 clinical trial of IVIG (intravenous immunoglobulin) for Alzheimer's disease meet its primary outcomes?",
+      "expected_pmid": "24781637",
+      "retrieved_pmids": [
+        "24781637",
+        "25115546",
+        "25392130"
+      ],
+      "hit": true,
+      "question_type": "direct_fact"
+    },
+    {
+      "id": "q9",
+      "question": "Which specific patient subgroup showed a statistically significant cognitive benefit from IVIG treatment in the phase 3 Alzheimer's trial?",
+      "expected_pmid": "24781637",
+      "retrieved_pmids": [
+        "35542991",
+        "24781637",
+        "39498901"
+      ],
+      "hit": true,
+      "question_type": "direct_fact"
+    },
+    {
+      "id": "q10",
+      "question": "In the APP23 mouse study, at what age did antibody \u03b21 treatment show protective effects on commissural neurons when treatment started at 3 months?",
+      "expected_pmid": "26141728",
+      "retrieved_pmids": [
+        "26141728",
+        "12146796",
+        "41566565"
+      ],
+      "hit": true,
+      "question_type": "direct_fact"
+    },
+    {
+      "id": "q11",
+      "question": "Did \u03b21 antibody treatment protect neurons when treatment started at 7 months of age, after plaque deposition had already begun in APP23 mice?",
+      "expected_pmid": "26141728",
+      "retrieved_pmids": [
+        "26141728",
+        "14645482",
+        "41566565"
+      ],
+      "hit": true,
+      "question_type": "direct_fact"
+    },
+    {
+      "id": "q12",
+      "question": "Which compound was found to trap amyloid-beta at the oligomer stage in this drug screening study?",
+      "expected_pmid": "22785403",
+      "retrieved_pmids": [
+        "39496112",
+        "7709731",
+        "34445475"
+      ],
+      "hit": false,
+      "question_type": "direct_fact"
+    },
+    {
+      "id": "q13",
+      "question": "What percentage of total amyloid-beta plaque load did the 9D5 antibody detect in the entorhinal cortex, CA1 region, and temporal neocortex?",
+      "expected_pmid": "22232007",
+      "retrieved_pmids": [
+        "22232007",
+        "22232007",
+        "1459467"
+      ],
+      "hit": true,
+      "question_type": "direct_fact"
+    },
+    {
+      "id": "q14",
+      "question": "Which monoclonal antibody showed beneficial cognitive effects among mild Alzheimer's patients, according to this review of clinical trials?",
+      "expected_pmid": "28066098",
+      "retrieved_pmids": [
+        "38253509",
+        "39432414",
+        "42412645"
+      ],
+      "hit": false,
+      "question_type": "synonym_stress_test"
+    },
+    {
+      "id": "q15",
+      "question": "Which Fcgamma receptors did human microglia express mRNA for, according to this study of antibody-opsonized amyloid beta interactions?",
+      "expected_pmid": "12404514",
+      "retrieved_pmids": [
+        "12404514",
+        "12404514",
+        "12404514"
+      ],
+      "hit": true,
+      "question_type": "direct_fact"
+    },
+    {
+      "id": "q16",
+      "question": "What percentage of total accumulated amyloid-beta is endogenous murine A\u03b2 in human APP transgenic mice, according to this study?",
+      "expected_pmid": "22608241",
+      "retrieved_pmids": [
+        "22608241",
+        "26141728",
+        "26002154"
+      ],
+      "hit": true,
+      "question_type": "direct_fact"
+    },
+    {
+      "id": "q17",
+      "question": "Which two behavioral assays showed improvement after passive anti-murine A\u03b2 immunization in the Tg2576 mouse model?",
+      "expected_pmid": "22608241",
+      "retrieved_pmids": [
+        "22608241",
+        "22608241",
+        "26820640"
+      ],
+      "hit": true,
+      "question_type": "direct_fact"
+    },
+    {
+      "id": "q18",
+      "question": "Which three intravenous immunoglobulin (IVIG) brand preparations were compared for antibody concentrations to Abeta1-42 in this study?",
+      "expected_pmid": "19840873",
+      "retrieved_pmids": [
+        "19840873",
+        "25115546",
+        "19840873"
+      ],
+      "hit": true,
+      "question_type": "direct_fact"
+    },
+    {
+      "id": "q19",
+      "question": "Which IVIG preparation had significantly higher antibody levels to Abeta1-42 monomer than the others, before antibody-antigen dissociation treatment?",
+      "expected_pmid": "19840873",
+      "retrieved_pmids": [
+        "19840873",
+        "19840873",
+        "19840873"
+      ],
+      "hit": true,
+      "question_type": "direct_fact"
+    },
+    {
+      "id": "q20",
+      "question": "Which two structures were shown to be unlabelled by thiazin red, despite containing tau or beta-amyloid protein?",
+      "expected_pmid": "7709731",
+      "retrieved_pmids": [
+        "7709731",
+        "7709731",
+        "7709731"
+      ],
+      "hit": true,
+      "question_type": "direct_fact"
+    },
+    {
+      "id": "q21",
+      "question": "What fraction of beta/A4 immunoreactive plaques in temporal neocortex also stained positive for either APP or APP-KPI, on average?",
+      "expected_pmid": "1740675",
+      "retrieved_pmids": [
+        "1740675",
+        "1740675",
+        "12146796"
+      ],
+      "hit": true,
+      "question_type": "direct_fact"
+    },
+    {
+      "id": "q22",
+      "question": "How long was the immunization period needed to obtain high-affinity anti-aggregating IgG antibodies using EFRH phage administration in guinea pigs?",
+      "expected_pmid": "11027345",
+      "retrieved_pmids": [
+        "11027345",
+        "25392130",
+        "17986215"
+      ],
+      "hit": true,
+      "question_type": "direct_fact"
+    },
+    {
+      "id": "q23",
+      "question": "What radioactive isotope was used to label the PEGylated 6E10 antibody for PET imaging in the TgCRND8 mouse model, and what is its half-life?",
+      "expected_pmid": "23284831",
+      "retrieved_pmids": [
+        "23284831",
+        "23284831",
+        "26892305"
+      ],
+      "hit": true,
+      "question_type": "direct_fact"
+    }
+  ]
+}
